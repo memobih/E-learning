@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/E-Learning.Api/E-Learning.Api.csproj" />
+    <Project Path="src/E-Learning.Application/E-Learning.Application.csproj" />
+    <Project Path="src/E-Learning.Domain/E-Learning.Domain.csproj" />
+    <Project Path="src/E-Learning.Infrastructure/E-Learning.Infrastructure.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,54 @@
+@host = https://localhost:7196
+
+### Get Courses
+GET {{host}}/api/courses?pageNumber=1&pageSize=10
+
+### Create Course
+POST {{host}}/api/courses
+Content-Type: application/json
+X-User-Role: Admin
+X-User-Id: 00000000-0000-0000-0000-000000000001
+
+{
+  "title": "Advanced C#",
+  "description": "Learn advanced concepts in C#",
+  "durationHours": 40,
+  "requiresApproval": true,
+  "isActive": true
+}
+
+### Create Learner
+POST {{host}}/api/learners
+Content-Type: application/json
+X-User-Role: Admin
+X-User-Id: 00000000-0000-0000-0000-000000000001
+
+{
+  "fullName": "John Doe",
+  "email": "john.doe@example.com",
+  "nationalId": "1234567890",
+  "department": "Engineering"
+}
+
+### Create Enrollment (Copy CourseId and LearnerId from previous responses)
+POST {{host}}/api/enrollments
+Content-Type: application/json
+X-User-Role: Learner
+X-User-Id: 00000000-0000-0000-0000-000000000002
+
+{
+  "learnerId": "YOUR-LEARNER-GUID-HERE",
+  "courseId": "YOUR-COURSE-GUID-HERE"
+}
+
+### Approve Enrollment (Copy EnrollmentId)
+POST {{host}}/api/enrollments/YOUR-ENROLLMENT-GUID-HERE/decision
+Content-Type: application/json
+X-User-Role: Manager
+X-User-Id: 00000000-0000-0000-0000-000000000003
+
+{
+  "enrollmentId": "YOUR-ENROLLMENT-GUID-HERE",
+  "decision": 2, 
+  "reason": "Approved for training"
+}

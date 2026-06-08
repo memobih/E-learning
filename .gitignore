@@ -1,0 +1,53 @@
+## Ignore Visual Studio / VS Code build directories and files
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Ignore build output and publish folders
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+publish/
+dist/
+out/
+
+## Ignore log files and databases
+*.log
+*.sqlite
+*.db
+*.db-shm
+*.db-wal
+*.mdf
+*.ldf
+
+## Ignore user secrets and environment-specific configuration
+secrets.json
+appsettings.Development.json
+*.env
+*.env.*
+
+## Ignore package manager directories and caches
+.nuget/
+**/packages/
+node_modules/
+.pnpm-store/
+
+## OS specific files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+## Temporary and scratch files
+temp/
+tmp/
+*.tmp
+*.temp
+*~
